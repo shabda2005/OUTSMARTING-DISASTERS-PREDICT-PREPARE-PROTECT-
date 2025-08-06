@@ -1,0 +1,32 @@
+App {
+    text-align: center;
+    padding: 2rem;
+    font-family: Arial, sans-serif;
+  }
+  
+  .coords {
+    margin: 1rem 0;
+  }
+  
+  .predict-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .predict-btn:hover {
+    background-color: #005fa3;
+  }
+  
+  .results {
+    margin-top: 2rem;
+    background-color: #f0f8ff;
+    padding: 1rem;
+    border-radius: 10px;
+    display: inline-block;
+  }
+  
